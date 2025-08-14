@@ -18,12 +18,12 @@ VPS with Ubuntu OS
 # GitHub Account
 Your GitHub account must meet the following criteria:
 
-At least a month old.
-At least one public repository.
-At least following 5 GitHub accounts and have at least 1 follower.
-Must allow the ceremony tools to read and write GitHub Gists on your account.
-Internet Connection
-You need a stable internet connection on your local system or a VPS to stay in the ceremony queue for hours, waiting for your turn.
+- At least a month old.
+- At least one public repository.
+- At least following 5 GitHub accounts and have at least 1 follower.
+- Must allow the ceremony tools to read and write GitHub Gists on your account.
+- Internet Connection
+- You need a stable internet connection on your local system or a VPS to stay in the ceremony queue for hours, waiting for your turn.
 
 # Install Dependecies
 Packages:
